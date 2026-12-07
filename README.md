@@ -195,9 +195,12 @@ pypy opsadmin/opsadmin.py     # 访问 http://IP:8002/  默认 admin/admin123
 
 ## 授权与合作
 
-本仓库为**商业源码**，非开源项目。购买/授权请通过以下方式联系：
-- 邮箱：your@email.com
-- 微信：your_wechat
+本仓库为**商业源码**，非开源项目。
+授权请通过以下方式联系：
+
+TG：@fox_lovemyself
+
+邮箱：zyue02561@gmail.com
 
 仅供学习研究使用，禁止未授权商用、二次分发。
 
