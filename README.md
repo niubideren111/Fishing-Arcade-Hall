@@ -1,2 +1,213 @@
-# Fishing-Arcade-Hall
+# Fishing-Arcade-Hall|捕鱼电玩城
 完整可运营的捕鱼电玩城源码：Cocos2d-x 客户端 + Python 服务端 + 运营后台 + 数据库。 含三个捕鱼房间、四个街机小游戏（大丰收/欢乐小丑/红黑大战/水浒传）、商城充值、兑奖、 VIP、任务、签到、排行榜、好友、聊天。附数据看板与单玩家输赢控制后台。A complete, production-ready arcade fishing game source: Cocos2d-x client + Python (Twisted) server + admin dashboard + database. 3 fishing rooms, 4 mini-games, shop, recharge, VIP, quests, ranking, friends, chat.
+
+<h1 align="center">捕鱼电玩城 · Fishing Arcade Hall</h1>
+
+<p align="center">
+  <b>完整可运营的捕鱼电玩城源码</b><br/>
+  Cocos2d-x 3.16 客户端 · Python 2.7 服务端 · 运营管理后台 · 数据库
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/client-Cocos2d--x%203.16-blue" />
+  <img src="https://img.shields.io/badge/server-Python%202.7%20%2B%20Twisted-green" />
+  <img src="https://img.shields.io/badge/db-Redis%20%2B%20MySQL-orange" />
+  <img src="https://img.shields.io/badge/platform-Android-lightgrey" />
+  <img src="https://img.shields.io/badge/license-Commercial-red" />
+</p>
+
+---
+
+## 这是什么
+
+一套**可以直接上线运营**的捕鱼电玩城完整源码。不是demo，不是残缺工程——客户端能打APK、服务端能起服、后台能看数据能控输赢，数据库表结构完整。
+
+适合：
+- 想快速搭建捕鱼/街机类手游的团队
+- 需要二开（换皮、改玩法、接自己的支付）的开发者
+- 学习手游服务端架构的同学
+
+---
+
+## 游戏截图
+
+
+|---|---|---|
+| ![大厅](docs/screenshots/1111.png) | ![活动](docs/screenshots/2222.png) | ![仓库](docs/screenshots/3333.png) |
+![小游戏](docs/screenshots/4444.png) | ![月卡](docs/screenshots/5555.png) | ![渔场](docs/screenshots/6666.png) |
+![充值](docs/screenshots/7777.png) | ![渔场](docs/screenshots/8888.png) |
+![渔场](docs/screenshots/99999.png) | ![渔场](docs/screenshots/101010..png) | ![后台](docs/screenshots/1111111.png) 
+---
+
+## 功能清单
+
+### 捕鱼玩法
+- 三个独立鱼场：**新手海滩**（1倍炮）、**深海巨兽**（30倍炮）、**幽灵船长**（300倍炮）
+- 炮台升级、换炮、倍率切换
+- 冰冻、锁定、自动开炮、核弹、激光等技能道具
+- 鱼群刷新、BOSS、鱼潮、特殊鱼（黄金鱼、年兽）
+- 实时结算、掉落钻石/道具、新手任务推进
+- 多人同桌、席位等待、聊天、表情
+
+### 街机小游戏（4 个）
+- **大丰收**（水果机）：8 种水果押注、彩池、开奖动画、历史记录
+- **欢乐小丑**：转盘抽奖
+- **红黑大战**：红黑押注、奖池
+- **水浒传**：水浒主题押注
+
+### 大厅系统
+- 游客登录 / 账号登录 / 用户协议
+- 商城（买金币 7 档、买钻石 8 档）
+- 兑奖商城（话费卡、京东卡等，勋章兑换）
+- 充值（充点小钱、贵族月卡、VIP 特权）
+- VIP 系统、贵族月卡
+- 每日签到、本月签到日历
+- 新手任务、每日任务、成长任务
+- 排行榜（财富榜/经验榜/魅力榜）
+- 仓库（道具、技能、赠送）
+- 社交（好友列表/申请/消息、一键点赞、添加好友、邀请奖励）
+- 活动中心（邀请奖励、每日任务、土豪发红包、成长大礼包）
+- 游戏大厅（四个小游戏入口）
+- 聊天系统、跑马灯、公告、红包
+
+### 运营后台
+- **数据看板**：在线人数、注册用户、今日新增、金币/钻石总量、充值笔数与总额
+- **用户管理**：玩家列表、搜索、**改金币/改钻石**
+- **留存分析**：次日/3日/7日/15日留存率
+- **付费信息**：每笔充值明细、充值总额
+- **鱼儿参数**：鱼种血量、倍率在线调整
+- **输赢控制**：单玩家 win/lose 模式 + 时长，控制命中率
+- **权限管理**：管理员增删、角色区分
+- **操作日志**：所有后台操作留痕
+- 配置管理、运行日志、hotfix 热更（原 webmgr）
+
+---
+
+## 技术栈
+
+| 层 | 技术 |
+|---|---|
+| 客户端 | Cocos2d-x 3.16 + JavaScript（SpiderMonkey 绑定）、Cocos Studio 2.1（csb 界面） |
+| 服务端 | Python 2.7（PyPy 2.5 推荐）+ Twisted 异步框架 |
+| 存储 | Redis（21 个实例分片）+ MySQL 5.7 |
+| 通信 | HTTP（登录/网关）+ 自定义 TCP 长连接（游戏） |
+| 后台 | Python + Twisted + Vue2 + EasyUI |
+| 构建 | Android NDK r10e + Ant + JDK 8 |
+
+---
+
+## 项目结构
+
+```
+├── client/                    客户端（Cocos2d-x 工程，可直接打 APK）
+│   └── Client/trunk/
+│       ├── games/fish/        JS 业务代码 + 资源 + 配置表
+│       └── frameworks/        引擎 + Android 工程
+├── server/                    服务端
+│   ├── config_online/         全部运营配置（JSON）
+│   ├── freetime/              服务框架
+│   ├── game-hall/             大厅逻辑
+│   ├── game-fish/             捕鱼逻辑
+│   ├── game-fruit/            大丰收
+│   ├── game-clown/            欢乐小丑
+│   ├── game-redblack/         红黑大战
+│   ├── game-shuihu/           水浒传
+│   └── run/                   运行目录
+├── webmgr/                    原运营后台（配置管理 + 日志）
+├── opsadmin/                  数据看板后台（新做）
+├── database/                  数据库备份
+└── docs/                      部署文档
+```
+
+---
+
+## 快速开始
+
+### 服务端（Linux）
+
+```bash
+# 1. 装 PyPy 2.5 + 依赖
+/opt/pypy/bin/pypy -m pip install twisted pymysql redis python-dateutil \
+    msgpack ujson cffi psutil six txaio autobahn
+
+# 2. 起 Redis（含 unix socket 实例，捕鱼必需）
+mkdir -p /home/zhangxq/redis && chmod 777 /home/zhangxq/redis
+for i in 0 1 2 3 4 5 6 7; do
+  redis-server --port 0 --unixsocket /home/zhangxq/redis/redis$i.sock \
+    --unixsocketperm 777 --daemonize yes --save '' --appendonly no
+done
+
+# 3. 导入数据库
+tar xzf database/db_dump.tar.gz
+for f in db_dump/*.sql; do mysql -uroot -p < $f; done
+
+# 4. 载入配置并启动
+redis-cli set 'freetime:server' "$(cat run/out.server.json)"
+cd run && bash bin/script/start_auto.sh
+
+# 5. 验证
+curl 'http://127.0.0.1:9010/door/getconn?clientId=Android_3.86_tyGuest%2Cuc.uc.0-hall28.uc.bydzz&token=t&userId=10086&code=abc'
+# 期望返回 {"code":0,"ip":"...","port":9012}
+```
+
+### 客户端（Windows）
+
+```bat
+subst R: "路径\client\Client\trunk"
+:: 同步资源到 assets（详见文档）
+:: NDK 编译
+set NDK_ROOT=D:\android-ndk-r10e
+R:\frameworks\runtime-src\proj.android> %NDK_ROOT%\ndk-build.cmd -j4
+:: ant 打包
+R:\frameworks\runtime-src\proj.android> ant debug
+:: 输出 bin\fish-debug.apk
+```
+
+### 运营后台
+
+```bash
+pypy opsadmin/opsadmin.py     # 访问 http://IP:8002/  默认 admin/admin123
+```
+
+---
+
+## 改 IP（换服务器地址）
+
+| 位置 | 文件 | 改什么 |
+|---|---|---|
+| 客户端 | `games/fish/server.json` | `srv_url` 改成 `http://你的IP:9010/` |
+| 服务端 | `run/out.server.json` | 所有 `ip` 字段改成你的 IP |
+
+> 客户端连游戏服的 TCP 地址由服务端 `/door/getconn` 返回，两边必须一致。
+
+---
+
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| `docs/01_服务器编译与部署说明.md` | 源码组成、环境、编译、内网/外网部署、常见问题 |
+| `docs/02_后台编译与部署说明.md` | 后台源码、编译、部署、登录 |
+| `docs/03_客户端源码说明.md` | 运行环境、打 APK 五步、改 IP、改图文资源 |
+
+---
+
+## 已知限制（诚实说明）
+
+- 第三方支付 SDK（微信/支付宝/渠道）为占位实现，充值走本地模拟发货，接入真实支付需对接渠道 SDK
+- 兑奖点击返回「目前版本正在升级中，请稍后」（防误操作占位）
+- 部分原版运营功能（如单玩家控制）已重写，非原厂实现
+
+---
+
+## 授权与合作
+
+本仓库为**商业源码**，非开源项目。购买/授权请通过以下方式联系：
+- 邮箱：your@email.com
+- 微信：your_wechat
+
+仅供学习研究使用，禁止未授权商用、二次分发。
+
+---
+
+<p align="center">⭐ 如果这个项目对你有帮助，欢迎 Star</p>
