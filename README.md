@@ -31,8 +31,6 @@
 
 ## 游戏截图
 
-
-|---|---|---|
 | ![大厅](docs/screenshots/1111.png) | ![活动](docs/screenshots/2222.png) | ![仓库](docs/screenshots/3333.png) |
 ![小游戏](docs/screenshots/4444.png) | ![月卡](docs/screenshots/5555.png) | ![渔场](docs/screenshots/6666.png) |
 ![充值](docs/screenshots/7777.png) | ![渔场](docs/screenshots/8888.png) |
