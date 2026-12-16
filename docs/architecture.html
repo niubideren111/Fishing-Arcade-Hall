@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>架构与目录 · 捕鱼游戏大厅源码 | Fishing Arcade Hall</title>
+  <meta name="description" content="Fishing Arcade Hall 架构拆解：Cocos2d-x 3.16 客户端、Python 2.7（Twisted）服务端、Redis/MySQL、HTTP 网关与自定义 TCP，以及项目目录说明。">
+  <meta name="keywords" content="捕鱼游戏架构,Cocos2d-x 捕鱼,Python Twisted 服务端,Redis MySQL,捕鱼游戏源码目录">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="架构与目录 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta property="og:description" content="Fishing Arcade Hall 架构拆解：Cocos2d-x 3.16 客户端、Python 2.7（Twisted）服务端、Redis/MySQL、HTTP 网关与自定义 TCP，以及项目目录说明。">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="架构与目录 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta name="twitter:description" content="Fishing Arcade Hall 架构拆解：Cocos2d-x 3.16 客户端、Python 2.7（Twisted）服务端、Redis/MySQL、HTTP 网关与自定义 TCP，以及项目目录说明。">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261216"><![endif]-->
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="assets/img/favicon.svg" alt="">捕鱼游戏大厅 · Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | 项目文档</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="zh-tw/">繁體中文</a><a href="en/">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a href="./">首页</a>
+      <a href="features.html">功能与系统</a>
+      <a class="active" href="architecture.html">架构与目录</a>
+      <a href="deployment.html">部署指南</a>
+      <a href="faq.html">常见问题</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="./">首页</a> / 架构与目录</p>
+  <section class="hero">
+    <h1>架构与目录</h1>
+    <p class="lead">从 Cocos2d-x 客户端到 Python/Twisted 服务端、Redis/MySQL、HTTP 网关与自定义 TCP 的分层结构。</p>
+  </section>
+  <section>
+    <h2>整体架构</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>层</th><th>职责</th><th>技术</th></tr></thead>
+      <tbody>
+        <tr><td>客户端</td><td>大厅、鱼场、炮台、技能、仓库与实时战斗</td><td>Cocos2d-x 3.16 + JavaScript + Cocos Studio</td></tr>
+        <tr><td>业务服务</td><td>大厅逻辑、捕鱼逻辑、玩家状态与实时结算</td><td>Python 2.7 + Twisted</td></tr>
+        <tr><td>存储</td><td>持久化数据、Redis 状态与分片</td><td>Redis + MySQL 5.7</td></tr>
+        <tr><td>通信</td><td>登录/网关 HTTP、游戏自定义 TCP 长连接</td><td>HTTP + TCP</td></tr>
+        <tr><td>后台</td><td>数据看板、用户、参数、权限与日志</td><td>Python/Twisted + Vue2 + EasyUI</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>通信与数据流</h2>
+    <ul>
+      <li>客户端先通过 HTTP 登录/网关接口获取连接信息，然后建立自定义 TCP 长连接进入游戏。</li>
+      <li>服务端使用 Twisted 处理网络事件，结合 Redis 保存实时状态与配置，MySQL 保存业务数据。</li>
+      <li>客户端连接地址由服务端 <code>/door/getconn</code> 返回；服务端配置与客户端 <code>server.json</code> 必须一致。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>完整商业版目录</h2>
+    <pre><code>Fishing Arcade Hall（完整商业版本）
+├── client/                     Cocos2d-x 客户端工程
+│   └── Client/trunk/
+│       ├── games/fish/         JS 业务代码、资源与配置表
+│       └── frameworks/         引擎与 Android 工程
+├── server/                     服务端
+│   ├── config_online/          运营配置（JSON）
+│   ├── freetime/               服务框架
+│   ├── game-hall/              大厅逻辑
+│   ├── game-fish/              捕鱼逻辑
+│   └── run/                    运行目录
+├── webmgr/                     原运营后台（配置管理 + 日志）
+├── opsadmin/                   数据看板后台
+├── database/                   数据库备份
+└── docs/                       部署文档与项目文档</code></pre>
+  </section>
+  <section>
+    <h2>当前公开仓库</h2>
+    <p>当前公开仓库提供服务端热更/活动脚本示例、项目文档和游戏截图，便于了解捕鱼游戏的逻辑结构与服务端代码风格。</p>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>类别</th><th>示例文件</th></tr></thead>
+      <tbody>
+        <tr><td>玩家/任务/活动</td><td><code>friendInviteFix.py</code>、<code>sdrw.py</code>、<code>benefits.py</code>、<code>dynamic.py</code>、<code>gametime.py</code></td></tr>
+        <tr><td>发炮/房间/结算</td><td><code>gunChange.py</code>、<code>gunchange2.py</code>、<code>match.py</code>、<code>matchscore.py</code>、<code>score.py</code>、<code>storm.py</code>、<code>table.py</code></td></tr>
+        <tr><td>掉落/活动</td><td><code>diamond.py</code>、<code>hotfix_crystal.py</code>、<code>cny*</code> 春节活动脚本</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small-note">公开仓库不包含完整客户端、Python/Twisted 服务端、运营后台、数据库和 Android 构建。</p>
+  </section>
+  <section>
+    <h2>技术选型与升级建议</h2>
+    <p>项目使用 Python 2.7、Cocos2d-x 3.16 与 Android NDK r10e，适合维护既有项目或作为游戏服务端架构参考。新项目建议升级到受支持的运行时和引擎版本，并补充 HTTPS、访问隔离、密钥管理、日志轮转、数据库备份与压测。</p>
+    <p><a class="btn" href="deployment.html">查看部署指南</a> <a class="btn ghost" href="faq.html">查看常见问题</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>文档</h4>
+          <ul><li><a href="features.html">功能与系统</a></li><li><a href="architecture.html">架构与目录</a></li><li><a href="deployment.html">部署指南</a></li><li><a href="faq.html">常见问题</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>仓库</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub 仓库</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">问题反馈</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">商业授权</a></li><li><a href="sitemap.xml">站点地图</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>联系</h4>
+          <ul>
+            <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email：<a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>完整商业版本与定制开发</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. 商业源码，未经书面授权不得商用、复制或再分发。商业部署请遵守所在地法律法规。</p></div>
+    </div>
+  </footer>
+</body>
+</html>

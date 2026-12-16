@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>常見問題 · 捕魚遊戲大廳原始碼 | Fishing Arcade Hall</title>
+  <meta name="description" content="關於 Fishing Arcade Hall 的常見問題：倉庫範圍、商業授權、技術棧、Android 客戶端、服務端部署與聯絡方式。">
+  <meta name="keywords" content="捕魚遊戲大廳常見問題,Fishing Arcade Hall,商業授權,Android 捕魚遊戲">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/zh-tw/faq.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://niubideren111.github.io/Fishing-Arcade-Hall/zh-tw/faq.html">
+  <link rel="alternate" hreflang="en" href="https://niubideren111.github.io/Fishing-Arcade-Hall/en/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="常見問題 · 捕魚遊戲大廳原始碼 | Fishing Arcade Hall">
+  <meta property="og:description" content="關於 Fishing Arcade Hall 的常見問題：倉庫範圍、商業授權、技術棧、Android 客戶端、服務端部署與聯絡方式。">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/zh-tw/faq.html">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="常見問題 · 捕魚遊戲大廳原始碼 | Fishing Arcade Hall">
+  <meta name="twitter:description" content="關於 Fishing Arcade Hall 的常見問題：倉庫範圍、商業授權、技術棧、Android 客戶端、服務端部署與聯絡方式。">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261216"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Fishing Arcade Hall 是什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fishing Arcade Hall（捕魚遊戲大廳）是一套 Cocos2d-x 3.16 客戶端 + Python 2.7（Twisted）服務端的捕魚遊戲專案，使用 Redis + MySQL 5.7 儲存，並提供運營後臺。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "當前公開倉庫包含完整專案嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不包含。當前公開倉庫提供服務端熱更/活動指令碼示例、遊戲截圖和專案文件，用於技術展示、架構參考與專案評估。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "完整商業版本包含什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完整的 Cocos2d-x 客戶端工程、Python/Twisted 服務端、運營後臺、Redis/MySQL 資料、Android 構建、部署文件與交付文件，以商業授權協議為準。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "使用什麼技術棧？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客戶端使用 Cocos2d-x 3.16 + JavaScript（SpiderMonkey 繫結）+ Cocos Studio 2.1；服務端使用 Python 2.7（PyPy 2.5 推薦）+ Twisted；儲存使用 Redis 多例項 + MySQL 5.7；通訊為 HTTP + 自定義 TCP；後臺使用 Python/Twisted + Vue2 + EasyUI；構建使用 Android NDK r10e + Ant + JDK 8。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支援什麼平臺？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客戶端以 Android APK 為主，使用 Cocos2d-x 3.16 構建；服務端和運營後臺部署在 Linux 環境。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何構建 Android 客戶端？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 Windows 安裝 Android NDK r10e、Ant 與 JDK 8，對映 client/Client/trunk 後同步資源，執行 ndk-build 與 ant debug，具體命令見部署指南。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何修改伺服器地址？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "修改客戶端 games/fish/server.json 的 srv_url，以及服務端 run/out.server.json 中的 ip 欄位；客戶端 TCP 地址由服務端 /door/getconn 返回，兩邊必須一致。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "服務端如何啟動？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完整商業版本中安裝 PyPy 與 Twisted 依賴，建立 Redis 例項、匯入 MySQL 資料，寫入 freetime:server 配置後執行 run/bin/script/start_auto.sh。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "使用什麼許可證？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "商業原始碼許可證，非開源許可證。公開內容僅限個人學習、技術研究與專案評估；商業運營、二次分發或換皮釋出需要書面授權。詳見 COMMERCIAL-LICENSE.md 與 LICENSE。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何聯絡授權或技術支援？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可透過 Telegram @fox_lovemyself、Email zyue02561@gmail.com 或 GitHub Issues 聯絡。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼仍使用 Python 2.7 與 Cocos2d-x 3.16？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "專案保留了原有技術棧，適合維護既有專案或作為架構參考。新專案建議升級到受支援的執行時和引擎版本，並補充 HTTPS、訪問隔離、金鑰管理與日誌監控。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="../assets/img/favicon.svg" alt="">捕魚遊戲大廳 · Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | 專案文件</small></a>
+      <span class="lang"><a href="../faq.html">简体中文</a><a href="./faq.html">繁體中文</a><a href="../en/faq.html">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a href="./">首頁</a>
+      <a href="../features.html">功能與系統</a>
+      <a href="../architecture.html">架構與目錄</a>
+      <a href="../deployment.html">部署指南</a>
+      <a class="active" href="faq.html">常見問題</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="./">首頁</a> / 常見問題</p>
+  <section class="hero">
+    <h1>常見問題</h1>
+    <p class="lead">關於 Fishing Arcade Hall 的倉庫範圍、技術棧、部署與商業授權。</p>
+  </section>
+  <section><div class="faq-item">
+  <h2>Fishing Arcade Hall 是什麼？</h2>
+  <p>Fishing Arcade Hall（捕魚遊戲大廳）是一套 Cocos2d-x 3.16 客戶端 + Python 2.7（Twisted）服務端的捕魚遊戲專案，使用 Redis + MySQL 5.7 儲存，並提供運營後臺。</p>
+</div><div class="faq-item">
+  <h2>當前公開倉庫包含完整專案嗎？</h2>
+  <p>不包含。當前公開倉庫提供服務端熱更/活動指令碼示例、遊戲截圖和專案文件，用於技術展示、架構參考與專案評估。</p>
+</div><div class="faq-item">
+  <h2>完整商業版本包含什麼？</h2>
+  <p>完整的 Cocos2d-x 客戶端工程、Python/Twisted 服務端、運營後臺、Redis/MySQL 資料、Android 構建、部署文件與交付文件，以商業授權協議為準。</p>
+</div><div class="faq-item">
+  <h2>使用什麼技術棧？</h2>
+  <p>客戶端使用 Cocos2d-x 3.16 + JavaScript（SpiderMonkey 繫結）+ Cocos Studio 2.1；服務端使用 Python 2.7（PyPy 2.5 推薦）+ Twisted；儲存使用 Redis 多例項 + MySQL 5.7；通訊為 HTTP + 自定義 TCP；後臺使用 Python/Twisted + Vue2 + EasyUI；構建使用 Android NDK r10e + Ant + JDK 8。</p>
+</div><div class="faq-item">
+  <h2>支援什麼平臺？</h2>
+  <p>客戶端以 Android APK 為主，使用 Cocos2d-x 3.16 構建；服務端和運營後臺部署在 Linux 環境。</p>
+</div><div class="faq-item">
+  <h2>如何構建 Android 客戶端？</h2>
+  <p>在 Windows 安裝 Android NDK r10e、Ant 與 JDK 8，對映 client/Client/trunk 後同步資源，執行 ndk-build 與 ant debug，具體命令見部署指南。</p>
+</div><div class="faq-item">
+  <h2>如何修改伺服器地址？</h2>
+  <p>修改客戶端 games/fish/server.json 的 srv_url，以及服務端 run/out.server.json 中的 ip 欄位；客戶端 TCP 地址由服務端 /door/getconn 返回，兩邊必須一致。</p>
+</div><div class="faq-item">
+  <h2>服務端如何啟動？</h2>
+  <p>完整商業版本中安裝 PyPy 與 Twisted 依賴，建立 Redis 例項、匯入 MySQL 資料，寫入 freetime:server 配置後執行 run/bin/script/start_auto.sh。</p>
+</div><div class="faq-item">
+  <h2>使用什麼許可證？</h2>
+  <p>商業原始碼許可證，非開源許可證。公開內容僅限個人學習、技術研究與專案評估；商業運營、二次分發或換皮釋出需要書面授權。詳見 COMMERCIAL-LICENSE.md 與 LICENSE。</p>
+</div><div class="faq-item">
+  <h2>如何聯絡授權或技術支援？</h2>
+  <p>可透過 Telegram @fox_lovemyself、Email zyue02561@gmail.com 或 GitHub Issues 聯絡。</p>
+</div><div class="faq-item">
+  <h2>為什麼仍使用 Python 2.7 與 Cocos2d-x 3.16？</h2>
+  <p>專案保留了原有技術棧，適合維護既有專案或作為架構參考。新專案建議升級到受支援的執行時和引擎版本，並補充 HTTPS、訪問隔離、金鑰管理與日誌監控。</p>
+</div></section>
+  <section>
+    <p><a class="btn" href="../deployment.html">檢視部署指南</a> <a class="btn ghost" href="./">返回首頁</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>文件</h4>
+          <ul><li><a href="../features.html">功能與系統</a></li><li><a href="../architecture.html">架構與目錄</a></li><li><a href="../deployment.html">部署指南</a></li><li><a href="faq.html">常見問題</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>倉庫</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub 倉庫</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">問題回報</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">商業授權</a></li><li><a href="../sitemap.xml">網站地圖</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>聯絡</h4>
+          <ul>
+            <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email：<a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>完整商業版本與客製開發</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. 商業原始碼，未經書面授權不得商用、複製或再散布。商業部署請遵守當地法律法規。</p></div>
+    </div>
+  </footer>
+</body>
+</html>

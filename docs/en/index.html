@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fishing Arcade Hall Source · Cocos2d-x + Python/Twisted</title>
+  <meta name="description" content="Fishing Arcade Hall source: Cocos2d-x 3.16 client, Python/Twisted server, Redis/MySQL, Android build, three fishing rooms and an operations admin.">
+  <meta name="keywords" content="Fishing Arcade Hall, fishing game source, Cocos2d-x fishing, Python Twisted server, Android fishing game, Redis MySQL">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/Fishing-Arcade-Hall/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://niubideren111.github.io/Fishing-Arcade-Hall/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://niubideren111.github.io/Fishing-Arcade-Hall/en/">
+  <link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/Fishing-Arcade-Hall/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Fishing Arcade Hall Source · Cocos2d-x + Python/Twisted">
+  <meta property="og:description" content="Fishing Arcade Hall source: Cocos2d-x 3.16 client, Python/Twisted server, Redis/MySQL, Android build, three fishing rooms and an operations admin.">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/en/">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fishing Arcade Hall Source · Cocos2d-x + Python/Twisted">
+  <meta name="twitter:description" content="Fishing Arcade Hall source: Cocos2d-x 3.16 client, Python/Twisted server, Redis/MySQL, Android build, three fishing rooms and an operations admin.">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261216"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Fishing Arcade Hall Source",
+      "alternateName": [
+        "Fishing Arcade Hall",
+        "捕鱼游戏大厅",
+        "Fishing-Arcade-Hall"
+      ],
+      "description": "Fishing game project with a Cocos2d-x 3.16 client, Python/Twisted server, Redis/MySQL storage, Android build and operations admin.",
+      "codeRepository": "https://github.com/niubideren111/Fishing-Arcade-Hall",
+      "url": "https://niubideren111.github.io/Fishing-Arcade-Hall/",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python",
+        "TypeScript",
+        "HTML"
+      ],
+      "license": "https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md",
+      "author": {
+        "@type": "Organization",
+        "name": "niubideren111",
+        "url": "https://github.com/niubideren111"
+      },
+      "image": "https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg",
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "WebSite",
+      "name": "Fishing Arcade Hall Documentation",
+      "url": "https://niubideren111.github.io/Fishing-Arcade-Hall/",
+      "inLanguage": [
+        "zh-CN",
+        "zh-Hant",
+        "en"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="../assets/img/favicon.svg" alt="">Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | Project documentation</small></a>
+      <span class="lang"><a href="../">简体中文</a><a href="../zh-tw/">繁體中文</a><a href="./">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a class="active" href="./">Home</a>
+      <a href="faq.html">FAQ</a>
+      <a href="../features.html">Features (中文)</a>
+      <a href="../architecture.html">Architecture (中文)</a>
+      <a href="../deployment.html">Deployment (中文)</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+<section class="hero">
+  <h1>Fishing Arcade Hall Source</h1>
+  <p class="lead">A fishing game project built with a Cocos2d-x 3.16 + JavaScript client, a Python 2.7 (Twisted) server, Redis + MySQL 5.7 storage, an Android build and an operations admin.</p>
+  <div class="callout warn"><p><strong>Repository scope:</strong> This public repository provides selected server hotfix/event scripts, gameplay screenshots and documentation for technical reference and evaluation. The complete Cocos2d-x client, Python/Twisted server, operations admin, database and Android build are delivered under a separate commercial license.</p></div>
+  <p>
+    <a class="btn" href="faq.html">Read the FAQ</a>
+    <a class="btn ghost" href="../features.html">Features (中文)</a>
+    <a class="btn ghost" href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub repository</a>
+  </p>
+  <div class="pills">
+    <span class="pill">Cocos2d-x 3.16</span><span class="pill">JavaScript / SpiderMonkey</span><span class="pill">Python 2.7 Twisted</span>
+    <span class="pill">Redis</span><span class="pill">MySQL 5.7</span><span class="pill">Android NDK r10e</span><span class="pill">HTTP / TCP</span>
+  </div>
+  <figure class="hero-banner"><img src="../assets/img/hero-banner.webp" alt="Fishing Arcade Hall fishing battle screens"></figure>
+</section>
+<section>
+  <h2>Overview</h2>
+  <p>Fishing Arcade Hall is a commercial fishing game project. The client uses Cocos2d-x 3.16, JavaScript with SpiderMonkey bindings and Cocos Studio 2.1; the server uses Python 2.7 (Twisted); Redis and MySQL 5.7 provide runtime state and persistence. The complete edition includes three fishing rooms, cannon upgrades, skills, fish and boss spawns, real-time multiplayer, an Android build and an operations admin.</p>
+</section>
+<section>
+  <h2>Features</h2>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Module</th><th>Summary</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Fishing</strong></td><td>Starter Beach, Deep Sea Behemoth and Ghost Captain rooms; cannon upgrades and switching; freeze, lock, auto-fire, nuclear bomb and laser skills; fish waves, bosses and special fish; real-time settlement and drops; multiplayer tables, chat and emotes.</td></tr>
+      <tr><td><strong>Lobby</strong></td><td>Guest/account login, user agreement, daily sign-in, missions, leaderboards, inventory, friends, chat and announcements.</td></tr>
+      <tr><td><strong>Operations admin</strong></td><td>Dashboard, user management, retention analysis, fish parameters, roles/permissions, audit logs, configuration and hotfix.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section>
+  <h2>Technology stack</h2>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Layer</th><th>Technology</th></tr></thead>
+    <tbody>
+      <tr><td>Client</td><td>Cocos2d-x 3.16 + JavaScript (SpiderMonkey) + Cocos Studio 2.1</td></tr>
+      <tr><td>Server</td><td>Python 2.7 (PyPy 2.5 recommended) + Twisted</td></tr>
+      <tr><td>Storage</td><td>Redis (multi-instance) + MySQL 5.7</td></tr>
+      <tr><td>Communication</td><td>HTTP for login/gateway + custom TCP for the game</td></tr>
+      <tr><td>Admin</td><td>Python + Twisted + Vue2 + EasyUI</td></tr>
+      <tr><td>Build</td><td>Android NDK r10e + Ant + JDK 8</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section>
+  <h2>Documentation</h2>
+  <div class="card"><ul>
+    <li><a href="../features.html">Features (Simplified Chinese)</a></li>
+    <li><a href="../architecture.html">Architecture (Simplified Chinese)</a></li>
+    <li><a href="../deployment.html">Deployment (Simplified Chinese)</a></li>
+    <li><a href="faq.html">FAQ (English)</a></li>
+    <li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub repository</a></li>
+  </ul></div>
+</section>
+<section>
+  <h2>License and contact</h2>
+  <div class="card">
+    <p>This is <strong>commercial source code, not an open-source project</strong>. Public content is for personal study, technical research and evaluation only. Commercial operation, redistribution, white-label publishing or derivative commercial products require prior written permission.</p>
+    <p>Telegram: <a href="https://t.me/fox_lovemyself">@fox_lovemyself</a> · Email: <a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a> · <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">GitHub Issues</a></p>
+    <p><a class="btn" href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">Commercial license</a> <a class="btn ghost" href="https://github.com/niubideren111/Fishing-Arcade-Hall">View on GitHub</a></p>
+  </div>
+</section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>Docs</h4>
+          <ul><li><a href="../features.html">Features (中文)</a></li><li><a href="../architecture.html">Architecture (中文)</a></li><li><a href="../deployment.html">Deployment (中文)</a></li><li><a href="faq.html">FAQ</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>Repository</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub repository</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">Issues</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">Commercial license</a></li><li><a href="../sitemap.xml">Sitemap</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>Contact</h4>
+          <ul>
+            <li>Telegram: <a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email: <a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>Complete commercial edition & custom development</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. Commercial source code; no commercial use, copying or redistribution without written permission. Follow local laws before deployment.</p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fishing Arcade Hall Source FAQ</title>
+  <meta name="description" content="Frequently asked questions about Fishing Arcade Hall: repository scope, commercial license, technology stack, Android build and deployment.">
+  <meta name="keywords" content="Fishing Arcade Hall FAQ, fishing game source, Cocos2d-x, Python Twisted, commercial license">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/en/faq.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://niubideren111.github.io/Fishing-Arcade-Hall/zh-tw/faq.html">
+  <link rel="alternate" hreflang="en" href="https://niubideren111.github.io/Fishing-Arcade-Hall/en/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Fishing Arcade Hall Source FAQ">
+  <meta property="og:description" content="Frequently asked questions about Fishing Arcade Hall: repository scope, commercial license, technology stack, Android build and deployment.">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/en/faq.html">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fishing Arcade Hall Source FAQ">
+  <meta name="twitter:description" content="Frequently asked questions about Fishing Arcade Hall: repository scope, commercial license, technology stack, Android build and deployment.">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261216"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Fishing Arcade Hall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fishing Arcade Hall is a fishing game project built with a Cocos2d-x 3.16 + JavaScript client, a Python 2.7 (Twisted) server, Redis + MySQL 5.7 storage and an operations admin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the public repository contain the complete project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The public repository provides selected server hotfix/event scripts, gameplay screenshots and documentation for technical reference and evaluation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in the complete commercial edition?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The complete Cocos2d-x client project, Python/Twisted server, operations admin, Redis/MySQL data, Android build, deployment package and delivery documentation, subject to a commercial license agreement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the technology stack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Client: Cocos2d-x 3.16 + JavaScript (SpiderMonkey) + Cocos Studio 2.1. Server: Python 2.7 (PyPy 2.5 recommended) + Twisted. Storage: Redis + MySQL 5.7. Protocols: HTTP plus custom TCP. Build: Android NDK r10e + Ant + JDK 8."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which platforms are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The client targets Android via an APK built with Cocos2d-x. The server and operations admin run on Linux."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I build the Android client?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Install Android NDK r10e, Ant and JDK 8, map client/Client/trunk, synchronize resources, then run ndk-build and ant debug. See the deployment guide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I change the server address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Update srv_url in games/fish/server.json on the client and the ip fields in run/out.server.json on the server. The client TCP endpoint is returned by /door/getconn; both sides must match."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I start the server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the complete commercial edition, install PyPy/Twisted dependencies, create Redis instances, import the MySQL data, set the freetime:server configuration and run run/bin/script/start_auto.sh."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What license is used?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A commercial source license, not an open-source license. Public content is for personal study, technical research and evaluation; commercial operation or redistribution requires written permission. See COMMERCIAL-LICENSE.md and LICENSE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact for licensing or support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use Telegram @fox_lovemyself, email zyue02561@gmail.com, or open a GitHub issue."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="../assets/img/favicon.svg" alt="">Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | Project documentation</small></a>
+      <span class="lang"><a href="../faq.html">简体中文</a><a href="../zh-tw/faq.html">繁體中文</a><a href="./faq.html">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a href="./">Home</a>
+      <a class="active" href="faq.html">FAQ</a>
+      <a href="../features.html">Features (中文)</a>
+      <a href="../architecture.html">Architecture (中文)</a>
+      <a href="../deployment.html">Deployment (中文)</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="./">Home</a> / FAQ</p>
+  <section class="hero">
+    <h1>Frequently Asked Questions</h1>
+    <p class="lead">Repository scope, commercial licensing, technology and builds for Fishing Arcade Hall.</p>
+  </section>
+  <section><div class="faq-item">
+  <h2>What is Fishing Arcade Hall?</h2>
+  <p>Fishing Arcade Hall is a fishing game project built with a Cocos2d-x 3.16 + JavaScript client, a Python 2.7 (Twisted) server, Redis + MySQL 5.7 storage and an operations admin.</p>
+</div><div class="faq-item">
+  <h2>Does the public repository contain the complete project?</h2>
+  <p>No. The public repository provides selected server hotfix/event scripts, gameplay screenshots and documentation for technical reference and evaluation.</p>
+</div><div class="faq-item">
+  <h2>What is included in the complete commercial edition?</h2>
+  <p>The complete Cocos2d-x client project, Python/Twisted server, operations admin, Redis/MySQL data, Android build, deployment package and delivery documentation, subject to a commercial license agreement.</p>
+</div><div class="faq-item">
+  <h2>What is the technology stack?</h2>
+  <p>Client: Cocos2d-x 3.16 + JavaScript (SpiderMonkey) + Cocos Studio 2.1. Server: Python 2.7 (PyPy 2.5 recommended) + Twisted. Storage: Redis + MySQL 5.7. Protocols: HTTP plus custom TCP. Build: Android NDK r10e + Ant + JDK 8.</p>
+</div><div class="faq-item">
+  <h2>Which platforms are supported?</h2>
+  <p>The client targets Android via an APK built with Cocos2d-x. The server and operations admin run on Linux.</p>
+</div><div class="faq-item">
+  <h2>How do I build the Android client?</h2>
+  <p>Install Android NDK r10e, Ant and JDK 8, map client/Client/trunk, synchronize resources, then run ndk-build and ant debug. See the deployment guide.</p>
+</div><div class="faq-item">
+  <h2>How do I change the server address?</h2>
+  <p>Update srv_url in games/fish/server.json on the client and the ip fields in run/out.server.json on the server. The client TCP endpoint is returned by /door/getconn; both sides must match.</p>
+</div><div class="faq-item">
+  <h2>How do I start the server?</h2>
+  <p>In the complete commercial edition, install PyPy/Twisted dependencies, create Redis instances, import the MySQL data, set the freetime:server configuration and run run/bin/script/start_auto.sh.</p>
+</div><div class="faq-item">
+  <h2>What license is used?</h2>
+  <p>A commercial source license, not an open-source license. Public content is for personal study, technical research and evaluation; commercial operation or redistribution requires written permission. See COMMERCIAL-LICENSE.md and LICENSE.</p>
+</div><div class="faq-item">
+  <h2>How do I contact for licensing or support?</h2>
+  <p>Use Telegram @fox_lovemyself, email zyue02561@gmail.com, or open a GitHub issue.</p>
+</div></section>
+  <section>
+    <p><a class="btn" href="../deployment.html">Deployment guide (中文)</a> <a class="btn ghost" href="./">Back to home</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>Docs</h4>
+          <ul><li><a href="../features.html">Features (中文)</a></li><li><a href="../architecture.html">Architecture (中文)</a></li><li><a href="../deployment.html">Deployment (中文)</a></li><li><a href="faq.html">FAQ</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>Repository</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub repository</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">Issues</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">Commercial license</a></li><li><a href="../sitemap.xml">Sitemap</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>Contact</h4>
+          <ul>
+            <li>Telegram: <a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email: <a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>Complete commercial edition & custom development</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. Commercial source code; no commercial use, copying or redistribution without written permission. Follow local laws before deployment.</p></div>
+    </div>
+  </footer>
+</body>
+</html>

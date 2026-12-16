@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>部署指南 · 捕鱼游戏大厅源码 | Fishing Arcade Hall</title>
+  <meta name="description" content="Fishing Arcade Hall 部署指南：PyPy/Python 依赖、Redis、MySQL 导入、服务端启动、Cocos2d-x Android 构建、运营后台与服务器地址配置。">
+  <meta name="keywords" content="捕鱼游戏部署,Cocos2d-x Android 构建,Python Twisted 服务端,Redis MySQL,捕鱼游戏大厅">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="部署指南 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta property="og:description" content="Fishing Arcade Hall 部署指南：PyPy/Python 依赖、Redis、MySQL 导入、服务端启动、Cocos2d-x Android 构建、运营后台与服务器地址配置。">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="部署指南 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta name="twitter:description" content="Fishing Arcade Hall 部署指南：PyPy/Python 依赖、Redis、MySQL 导入、服务端启动、Cocos2d-x Android 构建、运营后台与服务器地址配置。">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261216"><![endif]-->
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="assets/img/favicon.svg" alt="">捕鱼游戏大厅 · Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | 项目文档</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="zh-tw/">繁體中文</a><a href="en/">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a href="./">首页</a>
+      <a href="features.html">功能与系统</a>
+      <a href="architecture.html">架构与目录</a>
+      <a class="active" href="deployment.html">部署指南</a>
+      <a href="faq.html">常见问题</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="./">首页</a> / 部署指南</p>
+  <section class="hero">
+    <h1>部署指南</h1>
+    <p class="lead">完整商业版本的运行环境、服务端启动、Android 客户端构建、运营后台与服务器地址配置。</p>
+  </section>
+  <div class="callout warn"><p><strong>注意：</strong>以下命令对应完整商业版本交付包。当前公开仓库不包含完整客户端、服务端、运营后台和数据库，不能单独启动完整项目。</p></div>
+  <section>
+    <h2>运行环境</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>组件</th><th>要求/说明</th></tr></thead>
+      <tbody>
+        <tr><td>系统</td><td>服务端与后台部署在 Linux 环境</td></tr>
+        <tr><td>服务端</td><td>PyPy/Python 2.7、Twisted</td></tr>
+        <tr><td>存储</td><td>Redis（多实例）、MySQL 5.7</td></tr>
+        <tr><td>客户端构建</td><td>Android NDK r10e、Ant、JDK 8、Cocos2d-x 3.16</td></tr>
+        <tr><td>后台</td><td>Python + Twisted + Vue2 + EasyUI</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>1. 启动服务端</h2>
+    <pre><code># 1. 安装 PyPy 2.5 + 依赖
+/opt/pypy/bin/pypy -m pip install twisted pymysql redis python-dateutil \
+    msgpack ujson cffi psutil six txaio autobahn
+
+# 2. 启动 Redis 实例
+mkdir -p /home/zhangxq/redis &amp;&amp; chmod 777 /home/zhangxq/redis
+for i in 0 1 2 3 4 5 6 7; do
+  redis-server --port 0 --unixsocket /home/zhangxq/redis/redis$i.sock \
+    --unixsocketperm 777 --daemonize yes --save &#x27;&#x27; --appendonly no
+done
+
+# 3. 导入数据库
+tar xzf database/db_dump.tar.gz
+for f in db_dump/*.sql; do mysql -uroot -p &lt; $f; done
+
+# 4. 载入配置并启动
+redis-cli set &#x27;freetime:server&#x27; &quot;$(cat run/out.server.json)&quot;
+cd run &amp;&amp; bash bin/script/start_auto.sh</code></pre>
+  </section>
+  <section>
+    <h2>2. 构建 Android 客户端</h2>
+    <pre><code>subst R: &quot;路径\client\Client\trunk&quot;
+:: 同步资源到 assets（详见部署文档）
+set NDK_ROOT=D:\android-ndk-r10e
+R:\frameworks\runtime-src\proj.android&gt; %NDK_ROOT%\ndk-build.cmd -j4
+R:\frameworks\runtime-src\proj.android&gt; ant debug
+:: 输出 bin\fish-debug.apk</code></pre>
+  </section>
+  <section>
+    <h2>3. 启动运营后台</h2>
+    <pre><code>pypy opsadmin/opsadmin.py    # 访问 http://IP:8002/</code></pre>
+    <p>首次登录后请立即修改默认管理员口令。</p>
+  </section>
+  <section>
+    <h2>修改服务器地址</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>位置</th><th>文件</th><th>修改内容</th></tr></thead>
+      <tbody>
+        <tr><td>客户端</td><td><code>games/fish/server.json</code></td><td><code>srv_url</code> 改为 <code>http://你的IP:9010/</code></td></tr>
+        <tr><td>服务端</td><td><code>run/out.server.json</code></td><td>所有 <code>ip</code> 字段改为你的 IP</td></tr>
+      </tbody>
+    </table></div>
+    <p>客户端连接游戏服的 TCP 地址由服务端 <code>/door/getconn</code> 返回，两边必须一致。</p>
+  </section>
+  <section>
+    <h2>上线前检查</h2>
+    <ul>
+      <li>使用 HTTPS 与访问控制，管理后台限制来源。</li>
+      <li>数据库、Redis 与管理后台使用独立凭证，避免默认口令。</li>
+      <li>配置日志轮转、数据库备份、进程守护与监控告警。</li>
+      <li>进行并发、断线重连与异常恢复测试。</li>
+      <li>确认游戏、虚拟资产、广告、未成年人保护与数据合规在当地合法合规。</li>
+    </ul>
+    <p><a class="btn" href="faq.html">常见问题</a> <a class="btn ghost" href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">商业授权</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>文档</h4>
+          <ul><li><a href="features.html">功能与系统</a></li><li><a href="architecture.html">架构与目录</a></li><li><a href="deployment.html">部署指南</a></li><li><a href="faq.html">常见问题</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>仓库</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub 仓库</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">问题反馈</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">商业授权</a></li><li><a href="sitemap.xml">站点地图</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>联系</h4>
+          <ul>
+            <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email：<a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>完整商业版本与定制开发</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. 商业源码，未经书面授权不得商用、复制或再分发。商业部署请遵守所在地法律法规。</p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>功能与系统 · 捕鱼游戏大厅源码 | Fishing Arcade Hall</title>
+  <meta name="description" content="捕鱼游戏大厅功能：新手海滩、深海巨兽、幽灵船长三鱼场，炮台升级与换炮、技能、鱼群/BOSS、实时结算、大厅系统与运营后台。">
+  <meta name="keywords" content="捕鱼游戏功能,捕鱼游戏大厅,捕鱼游戏玩法,捕鱼运营后台,Cocos2d-x 捕鱼">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/Fishing-Arcade-Hall/features.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Arcade Hall">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="功能与系统 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta property="og:description" content="捕鱼游戏大厅功能：新手海滩、深海巨兽、幽灵船长三鱼场，炮台升级与换炮、技能、鱼群/BOSS、实时结算、大厅系统与运营后台。">
+  <meta property="og:url" content="https://niubideren111.github.io/Fishing-Arcade-Hall/features.html">
+  <meta property="og:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fishing Arcade Hall 项目宣传图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="功能与系统 · 捕鱼游戏大厅源码 | Fishing Arcade Hall">
+  <meta name="twitter:description" content="捕鱼游戏大厅功能：新手海滩、深海巨兽、幽灵船长三鱼场，炮台升级与换炮、技能、鱼群/BOSS、实时结算、大厅系统与运营后台。">
+  <meta name="twitter:image" content="https://niubideren111.github.io/Fishing-Arcade-Hall/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261216"><![endif]-->
+</head>
+<body>
+  <a class="visually-hidden" href="#main">跳到正文</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./"><img class="brand-logo" src="assets/img/favicon.svg" alt="">捕鱼游戏大厅 · Fishing Arcade Hall<small>Cocos2d-x + Python/Twisted | 项目文档</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="zh-tw/">繁體中文</a><a href="en/">English</a></span>
+      <nav class="nav" aria-label="主导航">
+      <a href="./">首页</a>
+      <a class="active" href="features.html">功能与系统</a>
+      <a href="architecture.html">架构与目录</a>
+      <a href="deployment.html">部署指南</a>
+      <a href="faq.html">常见问题</a>
+      <a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="./">首页</a> / 功能与系统</p>
+  <section class="hero">
+    <h1>功能与系统</h1>
+    <p class="lead">Fishing Arcade Hall 的捕鱼玩法、大厅系统与运营后台模块。以下内容对应完整商业版本。</p>
+  </section>
+  <section>
+    <h2>捕鱼玩法</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>模块</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td><strong>鱼场</strong></td><td>新手海滩、深海巨兽、幽灵船长三个独立鱼场，面向不同炮倍和节奏。</td></tr>
+        <tr><td><strong>炮台</strong></td><td>炮台升级、换炮、倍率切换，支持自动开炮。</td></tr>
+        <tr><td><strong>技能</strong></td><td>冰冻、锁定、核弹、激光等技能与多人实时对战配合。</td></tr>
+        <tr><td><strong>鱼群</strong></td><td>鱼群刷新、BOSS、鱼潮、特殊鱼；区分不同的目标价值与体验。</td></tr>
+        <tr><td><strong>结算</strong></td><td>实时结算，掉落钻石和道具，推进新手任务。</td></tr>
+        <tr><td><strong>多人</strong></td><td>多人同桌、席位等待、聊天和表情。</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>大厅系统</h2>
+    <div class="card"><ul>
+      <li>游客登录、账号登录、用户协议</li>
+      <li>每日签到、本月签到日历</li>
+      <li>新手任务、每日任务、成长任务</li>
+      <li>排行榜（财富榜、经验榜、魅力榜）</li>
+      <li>仓库（道具、技能、赠送）</li>
+      <li>好友、聊天、公告与跑马灯</li>
+    </ul></div>
+  </section>
+  <section>
+    <h2>运营后台</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>模块</th><th>能力</th></tr></thead>
+      <tbody>
+        <tr><td>数据看板</td><td>在线人数、注册用户、今日新增等数据。</td></tr>
+        <tr><td>用户管理</td><td>玩家列表、搜索、修改金币/钻石。</td></tr>
+        <tr><td>留存分析</td><td>次日、3 日、7 日、15 日留存。</td></tr>
+        <tr><td>鱼儿参数</td><td>鱼种血量、倍率在线调整。</td></tr>
+        <tr><td>权限与日志</td><td>管理员权限区分、操作日志。</td></tr>
+        <tr><td>配置与热更</td><td>配置管理、运行日志、hotfix 热更。</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <div class="callout warn"><p><strong>仓库范围：</strong>完整客户端、服务端、运营后台、数据库和 Android 构建属于商业版本；公开仓库提供文档、截图与服务端脚本示例。</p></div>
+    <p><a class="btn" href="architecture.html">查看架构与目录</a> <a class="btn ghost" href="deployment.html">查看部署指南</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+        <div class="col third">
+          <h4>文档</h4>
+          <ul><li><a href="features.html">功能与系统</a></li><li><a href="architecture.html">架构与目录</a></li><li><a href="deployment.html">部署指南</a></li><li><a href="faq.html">常见问题</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>仓库</h4>
+          <ul><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall">GitHub 仓库</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues">问题反馈</a></li><li><a href="https://github.com/niubideren111/Fishing-Arcade-Hall/blob/main/COMMERCIAL-LICENSE.md">商业授权</a></li><li><a href="sitemap.xml">站点地图</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>联系</h4>
+          <ul>
+            <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email：<a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>完整商业版本与定制开发</li>
+          </ul>
+        </div>
+      </div>
+      <div class="base"><p>© 2026 niubideren111 / Fishing-Arcade-Hall. 商业源码，未经书面授权不得商用、复制或再分发。商业部署请遵守所在地法律法规。</p></div>
+    </div>
+  </footer>
+</body>
+</html>

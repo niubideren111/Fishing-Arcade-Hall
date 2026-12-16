@@ -1,0 +1,11 @@
+Copyright (c) 2026 niubideren111. All rights reserved.
+
+Fishing Arcade Hall / 捕鱼游戏大厅 source code, documentation and related materials.
+
+This repository is a public showcase of Fishing Arcade Hall. You may view and study the source and documentation for personal learning and non-commercial evaluation. No other rights are granted. Without prior written permission from the copyright holder, you may not copy, modify, distribute, sublicense, sell, deploy for commercial purposes, or create derivative commercial products from all or any part of this repository.
+
+The complete commercial edition (full Cocos2d-x client project, Python/Twisted server, operations admin, database, Android build, assets, delivery documentation and support) is available under a separate commercial license.
+
+Third-party components, if any, remain subject to their own licenses.
+
+THIS REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

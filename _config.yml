@@ -1,0 +1,15 @@
+title: "捕鱼游戏大厅 · Fishing Arcade Hall"
+description: "Fishing Arcade Hall 捕鱼游戏项目文档：Cocos2d-x 3.16 + JavaScript 客户端、Python 2.7（Twisted）服务端、Redis + MySQL 与运营后台。"
+author: niubideren111
+lang: zh-CN
+url: "https://niubideren111.github.io"
+baseurl: "/Fishing-Arcade-Hall"
+
+exclude:
+  - docs
+  - scripts
+  - "*.py"
+  - README.en.md
+  - README.zh-TW.md
+
+theme: null
