@@ -10,13 +10,7 @@
     <a href="COMMERCIAL-LICENSE.md"><img src="https://img.shields.io/badge/license-Commercial-red?style=for-the-badge" alt="Commercial license"></a>
     <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/"><img src="https://img.shields.io/badge/docs-online-0b9cd6?style=for-the-badge" alt="Documentation"></a>
   </p>
-  <p>
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/">Documentation</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/features.html">Features</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html">Architecture</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html">Deployment</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">FAQ</a>
-  </p>
+
 </div>
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | **English**
@@ -29,17 +23,7 @@
 >
 > This public repository provides selected server hotfix/event scripts, gameplay screenshots and project documentation for technical reference and evaluation. The complete Cocos2d-x client project, Python/Twisted server, operations admin, database, Android build and commercial delivery documentation are available under a separate commercial license. The public repository cannot run the complete project by itself.
 
-## Documentation
 
-| Page | Content |
-| --- | --- |
-| [Documentation home](https://niubideren111.github.io/Fishing-Arcade-Hall/) | Overview, technology stack, screenshots and repository scope |
-| [Features](https://niubideren111.github.io/Fishing-Arcade-Hall/features.html) | Fishing gameplay, lobby systems and operations admin |
-| [Architecture](https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html) | Client/server/data layers, protocols and directory structure |
-| [Deployment](https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html) | Server, Android client build, admin and IP configuration |
-| [FAQ](https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html) | Repository scope, licensing, builds and contact |
-
-The main documentation is in Simplified Chinese; this README summarizes the project for English readers.
 
 ## Complete commercial edition
 
@@ -71,7 +55,6 @@ The complete commercial edition additionally contains the `client/`, `server/`, 
 
 ## License and contact
 
-This is **commercial source code, not an open-source project**. Public content is for personal study, technical research and evaluation only. Commercial operation, redistribution, white-label publishing or derivative commercial products require prior written permission.
 
 - [Commercial license](COMMERCIAL-LICENSE.md)
 - [Copyright and usage terms](LICENSE)
