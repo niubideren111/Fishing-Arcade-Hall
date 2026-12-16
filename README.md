@@ -45,6 +45,17 @@
 ---
 
 ## 功能清单
+## 在线文档
+
+| 页面 | 内容 |
+| --- | --- |
+| [文档首页](https://niubideren111.github.io/Fishing-Arcade-Hall/) | 项目概览、技术栈、截图与仓库范围 |
+| [功能与系统](https://niubideren111.github.io/Fishing-Arcade-Hall/features.html) | 捕鱼玩法、大厅系统与运营后台 |
+| [架构与目录](https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html) | 客户端/服务端/数据层、协议与目录结构 |
+| [部署指南](https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html) | 服务端、Android 客户端、后台与 IP 配置 |
+| [常见问题](https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html) | 仓库范围、商业授权、构建与联系 |
+
+> 文档站通过 GitHub Pages 发布；如果文档站暂时不可访问，也可以直接查看仓库中的 [`docs/`](docs/) 静态文件。
 
 ### 捕鱼玩法
 - 三个独立鱼场：**新手海滩**（1倍炮）、**深海巨兽**（30倍炮）、**幽灵船长**（300倍炮）
