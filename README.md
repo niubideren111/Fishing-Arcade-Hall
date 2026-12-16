@@ -1,5 +1,5 @@
 # Fishing-Arcade-Hall|捕鱼电玩城
-完整可运营的捕鱼电玩城源码：Cocos2d-x 客户端 + Python 服务端 + 运营后台 + 数据库。 含三个捕鱼房间、四个街机小游戏（大丰收/欢乐小丑/红黑大战/水浒传）、商城充值、兑奖、 VIP、任务、签到、排行榜、好友、聊天。附数据看板与单玩家输赢控制后台。A complete, production-ready arcade fishing game source: Cocos2d-x client + Python (Twisted) server + admin dashboard + database. 3 fishing rooms, 4 mini-games, shop, recharge, VIP, quests, ranking, friends, chat.
+完整可运营的捕鱼电玩城源码：Cocos2d-x 客户端 + Python 服务端 + 运营后台 + 数据库。 含三个捕鱼房间、四个街机小游戏（大丰收/欢乐小丑/红黑大战/水浒传）、商城、 VIP、任务、签到、排行榜、好友、聊天。附数据看板与单玩家输赢控制后台。A complete, production-ready arcade fishing game source: Cocos2d-x client + Python (Twisted) server + admin dashboard + database. 3 fishing rooms, 4 mini-games, shop, recharge, VIP, quests, ranking, friends, chat.
 
 <h1 align="center">捕鱼电玩城 · Fishing Arcade Hall</h1>
 
@@ -56,8 +56,8 @@
 ### 大厅系统
 - 游客登录 / 账号登录 / 用户协议
 - 商城（买金币 7 档、买钻石 8 档）
-- 兑奖商城（话费卡、京东卡等，勋章兑换）
-- 充值（充点小钱、贵族月卡、VIP 特权）
+- 商城（话费卡、京东卡等，勋章）
+- （充点小钱、贵族月卡、VIP 特权）
 - VIP 系统、贵族月卡
 - 每日签到、本月签到日历
 - 新手任务、每日任务、成长任务
@@ -191,16 +191,13 @@ pypy opsadmin/opsadmin.py     # 访问 http://IP:8002/  默认 admin/admin123
 
 ---
 
-## 授权与合作
+## 联系
 
-本仓库为**商业源码**，非开源项目。
-授权请通过以下方式联系：
 
 TG：@fox_lovemyself
 
 邮箱：zyue02561@gmail.com
 
-仅供学习研究使用，禁止未授权商用、二次分发。
 
 ---
 
