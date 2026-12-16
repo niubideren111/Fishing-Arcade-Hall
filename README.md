@@ -1,4 +1,3 @@
-# Fishing-Arcade-Hall|捕鱼电玩城
 <div align="center">
   <img src="docs/assets/img/hero-banner.webp" alt="捕鱼游戏大厅 · Fishing Arcade Hall — Cocos2d-x + Python/Twisted" width="100%">
   <h1>捕鱼游戏大厅 · Fishing Arcade Hall</h1>
@@ -26,33 +25,14 @@
 </div>
 
 **简体中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md)
-完整可运营的捕鱼电玩城源码：Cocos2d-x 客户端 + Python 服务端 + 运营后台 + 数据库。 含三个捕鱼房间、四个街机小游戏（大丰收/欢乐小丑/红黑大战/水浒传）、商城、 VIP、任务、签到、排行榜、好友、聊天。附数据看板与单玩家输赢控制后台。A complete, production-ready arcade fishing game source: Cocos2d-x client + Python (Twisted) server + admin dashboard + database. 3 fishing rooms, 4 mini-games, shop, recharge, VIP, quests, ranking, friends, chat.
 
-<h1 align="center">捕鱼电玩城 · Fishing Arcade Hall</h1>
+**相关搜索：** 捕鱼游戏大厅 · 捕鱼游戏源码 · Fishing Arcade Hall · Cocos2d-x 捕鱼 · Python Twisted 游戏服务端 · Android 捕鱼游戏 · Redis 游戏服务端 · 游戏大厅源码
 
-<p align="center">
-  <b>完整可运营的捕鱼电玩城源码</b><br/>
-  Cocos2d-x 3.16 客户端 · Python 2.7 服务端 · 运营管理后台 · 数据库
-</p>
+## 项目简介
 
-<p align="center">
-  <img src="https://img.shields.io/badge/client-Cocos2d--x%203.16-blue" />
-  <img src="https://img.shields.io/badge/server-Python%202.7%20%2B%20Twisted-green" />
-  <img src="https://img.shields.io/badge/db-Redis%20%2B%20MySQL-orange" />
-  <img src="https://img.shields.io/badge/platform-Android-lightgrey" />
-  <img src="https://img.shields.io/badge/license-Commercial-red" />
-</p>
+**Fishing Arcade Hall（捕鱼游戏大厅）** 是一套由 Cocos2d-x 3.16 客户端、Python 2.7（Twisted）服务端、Redis + MySQL 数据层和运营后台组成的捕鱼游戏项目。客户端使用 JavaScript（SpiderMonkey 绑定）与 Cocos Studio 2.1 界面，服务端使用 Twisted 异步框架和自定义 TCP 长连接，支持 Android APK 构建。
 
----
-
-## 这是什么
-
-一套**可以直接上线运营**的捕鱼电玩城完整源码。不是demo，不是残缺工程——客户端能打APK、服务端能起服、后台能看数据能控输赢，数据库表结构完整。
-
-适合：
-- 想快速搭建捕鱼/街机类手游的团队
-- 需要二开（换皮、改玩法、接自己的支付）的开发者
-- 学习手游服务端架构的同学
+**English overview:** Fishing Arcade Hall is a Cocos2d-x 3.16 + Python 2.7 (Twisted) fishing game project with Redis/MySQL storage, an Android client build and an operations admin. This repository documents the architecture, deployment and commercial licensing scope.
 
 ---
 
