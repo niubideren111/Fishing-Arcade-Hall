@@ -10,13 +10,7 @@
     <a href="COMMERCIAL-LICENSE.md"><img src="https://img.shields.io/badge/license-Commercial-red?style=for-the-badge" alt="商業授權"></a>
     <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/"><img src="https://img.shields.io/badge/docs-online-0b9cd6?style=for-the-badge" alt="線上文件"></a>
   </p>
-  <p>
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/">線上文件</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/features.html">功能與系統</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html">架構與目錄</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html">部署指南</a> ·
-    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">常見問題</a>
-  </p>
+
   <p>
     <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/stargazers"><img src="https://img.shields.io/github/stars/niubideren111/Fishing-Arcade-Hall?style=for-the-badge" alt="GitHub stars"></a>
     <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/network/members"><img src="https://img.shields.io/github/forks/niubideren111/Fishing-Arcade-Hall?style=for-the-badge" alt="GitHub forks"></a>
@@ -38,17 +32,7 @@
 >
 > 當前公開倉庫提供服務端熱更/活動指令碼示例、遊戲截圖和專案文件，用於技術展示、架構參考與專案評估。完整的 Cocos2d-x 客戶端、Python/Twisted 服務端、運營後臺、資料庫、Android 構建與商業交付文件屬於商業授權範圍；公開倉庫不能單獨執行完整專案。
 
-## 線上文件
 
-| 頁面 | 內容 |
-| --- | --- |
-| [文件首頁](https://niubideren111.github.io/Fishing-Arcade-Hall/) | 專案概覽、技術棧、截圖與倉庫範圍 |
-| [功能與系統](https://niubideren111.github.io/Fishing-Arcade-Hall/features.html) | 捕魚玩法、大廳系統與運營後臺 |
-| [架構與目錄](https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html) | 客戶端/服務端/資料層、協議與目錄結構 |
-| [部署指南](https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html) | 服務端、Android 客戶端、後臺與 IP 配置 |
-| [常見問題](https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html) | 倉庫範圍、商業授權、構建與聯絡 |
-
-> 文件站透過 GitHub Pages 釋出；如果文件站暫時不可訪問，也可以直接檢視倉庫中的 [`docs/`](docs/) 靜態檔案。
 
 ## 功能與模組（完整商業版本）
 
