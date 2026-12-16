@@ -1,4 +1,31 @@
 # Fishing-Arcade-Hall|捕鱼电玩城
+<div align="center">
+  <img src="docs/assets/img/hero-banner.webp" alt="捕鱼游戏大厅 · Fishing Arcade Hall — Cocos2d-x + Python/Twisted" width="100%">
+  <h1>捕鱼游戏大厅 · Fishing Arcade Hall</h1>
+  <p><b>Cocos2d-x 3.16 + JavaScript 客户端｜Python 2.7（Twisted）服务端｜Redis + MySQL｜Android APK｜运营后台</b></p>
+  <p>
+    <img src="https://img.shields.io/badge/client-Cocos2d--x%203.16-blue?style=for-the-badge" alt="Cocos2d-x 3.16">
+    <img src="https://img.shields.io/badge/server-Python%202.7%20%2B%20Twisted-green?style=for-the-badge" alt="Python 2.7 + Twisted">
+    <img src="https://img.shields.io/badge/storage-Redis%20%2B%20MySQL-orange?style=for-the-badge" alt="Redis + MySQL">
+    <img src="https://img.shields.io/badge/platform-Android-lightgrey?style=for-the-badge" alt="Android">
+    <a href="COMMERCIAL-LICENSE.md"><img src="https://img.shields.io/badge/license-Commercial-red?style=for-the-badge" alt="商业授权"></a>
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/"><img src="https://img.shields.io/badge/docs-online-0b9cd6?style=for-the-badge" alt="在线文档"></a>
+  </p>
+  <p>
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/">在线文档</a> ·
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/features.html">功能与系统</a> ·
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/architecture.html">架构与目录</a> ·
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/deployment.html">部署指南</a> ·
+    <a href="https://niubideren111.github.io/Fishing-Arcade-Hall/faq.html">常见问题</a>
+  </p>
+  <p>
+    <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/stargazers"><img src="https://img.shields.io/github/stars/niubideren111/Fishing-Arcade-Hall?style=for-the-badge" alt="GitHub stars"></a>
+    <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/network/members"><img src="https://img.shields.io/github/forks/niubideren111/Fishing-Arcade-Hall?style=for-the-badge" alt="GitHub forks"></a>
+    <a href="https://github.com/niubideren111/Fishing-Arcade-Hall/issues"><img src="https://img.shields.io/github/issues/niubideren111/Fishing-Arcade-Hall?style=for-the-badge" alt="GitHub issues"></a>
+  </p>
+</div>
+
+**简体中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 完整可运营的捕鱼电玩城源码：Cocos2d-x 客户端 + Python 服务端 + 运营后台 + 数据库。 含三个捕鱼房间、四个街机小游戏（大丰收/欢乐小丑/红黑大战/水浒传）、商城、 VIP、任务、签到、排行榜、好友、聊天。附数据看板与单玩家输赢控制后台。A complete, production-ready arcade fishing game source: Cocos2d-x client + Python (Twisted) server + admin dashboard + database. 3 fishing rooms, 4 mini-games, shop, recharge, VIP, quests, ranking, friends, chat.
 
 <h1 align="center">捕鱼电玩城 · Fishing Arcade Hall</h1>
